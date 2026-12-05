@@ -19,8 +19,20 @@
 
 # Form handling:
 # Main quote forms (home, /contact/, /piping-services/) use Netlify Forms, name="quote",
-# and post to /thank-you/. The cleaning sub-site uses a separate Netlify form
-# (name="cleaningservices-lead"). Notifications go to dean@lineach.com.
+# and post to /thank-you/. Notifications go to dean@lineach.com.
+#
+# The old /cleaningservices/ sub-site was removed on 5 Dec 2026. Keep these 301s so
+# bookmarked and indexed URLs go to the homepage instead of 404.
+[[redirects]]
+  from = "/cleaningservices"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/cleaningservices/*"
+  to = "/"
+  status = 301
+
 
 # Custom domain will be configured in the Netlify dashboard after first deploy.
 # Recommended: Add lineach.com and www.lineach.com in Netlify > Domain settings.
