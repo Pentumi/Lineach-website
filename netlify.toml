@@ -17,177 +17,25 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-# Labour-provider pivot (8 Dec 2026): old piping, services and contact URLs 301 to the closest new page.
-# The old /cleaningservices/ sub-site was removed on 5 Dec 2026; its 301s stay below.
-[[redirects]]
-  from = "/piping-services"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/piping-services.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/piping-services/*"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/process-piping"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/process-piping.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/utility-piping"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/utility-piping.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/instrument-piping"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/instrument-piping.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/high-purity-piping"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/high-purity-piping.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/pharma-piping"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/pharma-piping.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/semiconductor-tool-hook-up"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/semiconductor-tool-hook-up.html"
-  to = "/pipe-fitters/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/welding-services"
-  to = "/welders/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/welding-services.html"
-  to = "/welders/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/welding"
-  to = "/welders/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/welding.html"
-  to = "/welders/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/services"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/services/"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/services/*"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/contact"
-  to = "/request-labour/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/contact/"
-  to = "/request-labour/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/privacy-policy"
-  to = "/privacy/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/privacy-policy.html"
-  to = "/privacy/"
-  status = 301
-  force = true
-
+# Form handling:
+# Main quote forms (home, /contact/, /piping-services/) use Netlify Forms, name="quote",
+# and post to /thank-you/. Notifications go to dean@lineach.com.
+#
+# The old /cleaningservices/ sub-site was removed on 5 Dec 2026. Keep these 301s so
+# bookmarked and indexed URLs go to the homepage instead of 404.
 [[redirects]]
   from = "/cleaningservices"
   to = "/"
   status = 301
-  force = true
 
 [[redirects]]
   from = "/cleaningservices/*"
   to = "/"
   status = 301
-  force = true
 
 
+# Custom domain will be configured in the Netlify dashboard after first deploy.
+# Recommended: Add lineach.com and www.lineach.com in Netlify > Domain settings.
 # Long cache for static assets (filenames are stable; bump the name if an asset changes)
 [[headers]]
   for = "/images/*"
