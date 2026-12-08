@@ -35,78 +35,78 @@
 
 
 # 8 Dec 2026: the labour-provider pivot was reverted (Dean) and the piping site restored (5daa9cd).
-# The pivot pages are 301'd to the homepage so nothing crawled during the pivot 404s.
+# The pivot pages are 301'd to /site-crews/ (the site crews page added 8 Dec 2026).
 # /privacy-policy.html ("Lineach Detailing") was removed; it now 301s to /privacy/.
 # /SEO-IMPLEMENTATION.md stays deleted (404).
 [[redirects]]
   from = "/pipe-fitters"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/pipe-fitters/"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/pipe-fitters/*"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/welders"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/welders/"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/welders/*"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/general-operatives"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/general-operatives/"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/general-operatives/*"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/request-labour"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/request-labour/"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/request-labour/*"
-  to = "/"
+  to = "/site-crews/"
   status = 301
   force = true
 
